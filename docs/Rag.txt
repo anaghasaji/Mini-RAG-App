@@ -1,0 +1,147 @@
+Preview
+
+ISSN: 1443-2471 (Print) 1836-084X (Online) Journal homepage: https://www.tandfonline.com/loi/texp20
+
+Machine learning
+Tim Keeping
+To cite this article: Tim Keeping (2019) Machine learning, Preview, 2019:199, 37-37, DOI:
+10.1080/14432471.2019.1597409
+To link to this article: https://doi.org/10.1080/14432471.2019.1597409
+
+Published online: 10 May 2019.
+
+Submit your article to this journal
+
+Article views: 36
+
+View Crossmark data
+
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=texp20
+
+Data trends
+
+Data trends
+pattern recognition in images and signals
+since the wonders of digital computers
+allowed “the first steps towards
+automated processing of gravity” in
+1967 (Hansen et al., 1967). Little surprise
+that ML is full of the same words and
+processes. Regularisation, matrices and
+error minimisation on super computers
+crunching kernels and optimisation.
+Rename the work function to objective
+function, and you are almost at a Doug
+Oldenburg ASEG talk.
+
+Tim Keeping
+Associate Editor for geophysical data
+management and analysis
+technical-standards@aseg.org.au
+
+Machine learning
+The renaming of statistics to data
+science was easy to follow, but
+why a separate name for Machine
+Learning (ML)? Technology bloggers
+have described machine learning as
+programmes that use data to write
+themselves, accumulating rules-ofthumb “knowledge” in the form of
+statistical models to apply to data,
+especially visual data. Legend says after
+Google’s AlphaGo beat the world’s best
+Go players, a version stripped of its
+“knowledge”, but armed with machine
+learning hardware, supposedly learnt
+to play from scratch and could beat its
+“older brother” in under a week. Cue the
+spooky music.
+Lucky for geophysicists and
+geostatisticians, the impending AI
+apocalypse is just what industry has
+been ordering for years. The industry
+has been at the front line of applied
+
+37
+
+PREVIEW
+
+April 2019
+
+“the impending AI apocalypse
+
+is just what industry has been
+ordering for years”
+
+But what can it do for me – or for
+you? I looked at Google’s introductory
+Tensorflow lesson (Google, 2019), which
+resolves 60 000 pictures of clothing into
+10 classes with 87% accuracy. It fell short
+of the psychologically classic 95% mark,
+but it could still help us get through the
+dry parts faster. I could train the software
+with radiometric line data, and then use
+it to identify odd readings in a survey.
+It could consume various layers within
+a multi layered storage format, such as
+the Multi Resolution Raster featured a
+few issues ago, and form “opinions” by
+predicting holes in data, or flag inferred
+contradictions when new data is added.
+ML supposedly promises all this without
+(much) programming.
+Data science also promises to find
+yet unknown relationships, but a
+concern for users of said models will
+be the cumulative effect of the various
+confidence measurements of each
+data set used. If Tensorflow operates
+with 87% success on a 100% labelled
+data set (i.e. the answers can be
+
+checked), what about surveys where
+only 95% or less of measurements are
+considered quality compliant. Is one
+fifth of the resulting map suspect?
+If so, which parts? Geostatistically a
+confidence measure on the input and
+output matters, as geological models
+are spun by methods that have more
+in common with computer science
+than geology. Each pixel and polygon
+could have an individual measurement
+for various survey aspects such as
+flight speed, height, and the various
+instrument related measures, which
+ML could probably be trained to
+generate.
+This (sort of ) ties into numbers, and
+the methods we think we can use.
+I am currently being extra wary of
+treating supposedly similar numbers
+with the same techniques. I am a user
+of the open source Python package
+Fatiando, whose author has just
+announced he has submitted a paper
+to Geophysics questioning the gravity
+anomaly as a harmonic function
+and the mathematical methods that
+entails. Go to Leonardo Uieda’s home
+page https://www.leouieda.com/
+papers/use-the-disturbance.html to
+read more.
+
+References
+Hansen, D.A., Heinrichs, Jr. W.E., Holmer,
+R.C., MacDougall, R.E., Rogers, G.R.,
+Sumner, J.S., and Ward, S.H. 1967.
+Mining Geophysics Volume II, Theory.
+doi:10.1190/1.9781560802716
+Google. 2019. Train your first neural
+network: basic classification. https://www.
+tensorflow.org/tutorials/keras/basic_
+classification (accessed 06 03 2019).
+
+

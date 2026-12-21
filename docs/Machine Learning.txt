@@ -1,0 +1,3218 @@
+435
+
+RAG and RAG defects
+Luigi D Notarangelo*,
+Anna Villa? and Klaus SchwarzS
+Products
+
+of the recombination-activating
+
+crucial role in lymphoid
+the functional
+properties
+better
+
+defined.
+
+sequence
+generation
+
+Some
+
+gene
+
+cell development.
+of RAG protein
+mutations
+
+During
+domains
+
+(RAG)
+
+play a
+
+the past year,
+have been
+
+that alter the amino
+
+acid
+
+of RAG1
+or RAG2
+have been shown to disturb
+B cell
+and to partially disturb
+T cell generation,
+resulting
+in
+
+Omenn
+
+syndrome
+
+of RAGS
+
+indicates
+
+in humans;
+their
+
+moreover,
+
+peripheral
+
+role in lymphoid
+
+re-expression
+
+cell homeostasis.
+
+Addresses
+*Department
+of Pediatrics,
+University of Brescia, Spedali Civili,
+25122 Brescia, Italy; e-mail: notarang@master.cci.unibs.it
+tHuman Genome and Multifactorial
+Disease, lstituto di Tecnologie
+Biomediche
+Avanzate, Consiglio
+Nazionale delle Richerche,
+via Fratelli
+Cervi 93, 20090 Segrate (Ml), Italy; e-mail: villa@itba.mi.cnr.it
+tDepartment
+of Transfusion
+Medicine, University
+of Ulm,
+Helmholtzstrasse
+10, D-89081
+Ulm, Germany;
+e-mail: klaus.schwarz@medizin.uni-ulm.de
+Correspondence:
+Luigi D Notarangelo
+Current
+
+Opinion
+
+in Immunology
+
+1999,
+
+11:435-442
+
+http://biomednet.com/elecref/0952791501100435
+0 Elsevier
+
+Science
+
+Ltd ISSN
+
+0952-7915
+
+Abbreviations
+D
+DNA-PK
+dsb
+INT
+J
+NF-Y
+OS
+RAG
+RSS
+SCID
+V
+
+diversity
+DNA-dependent
+protein kinase
+double-strand
+break
+integrase
+joining
+nuclear factor Y
+Omenn syndrome
+recombination-activating
+gene
+recombination
+signal sequence
+severe combined
+immunodeficiency
+variable
+
+Introduction
+In vertebrates,
+adaptive immune responses require a
+highly sophisticated
+and diverse repertoire of antigen
+specific receptors on the surface of T and B lymphocytes
+that is generated through the process that brings together the variable (V) and the joining (J) segments, with or
+without the diversity (D) segments, of the antigen-receptor - the V(D)J recombination process. Not surprisingly,
+the molecular components of the recombination machinery have been highly conserved throughout evolution.
+Naturally occurring and artificially created mutants of
+these components
+indicate the crucial need for the
+integrity of V(D)J recombination for lymphoid cell development (Table 1). Moreover, the recent demonstration
+that leaky defects in this process - for example, some
+mutant recombination-activating
+gene (RAG) alleles result in a disturbed T cell repertoire and immune deficiency with autoreactive manifestations (Omenn
+syndrome [OS]) broadens the clinical spectrum of disorders associated with
+abnormalities
+of V(D)J
+recombination. This review summarizes the most recent
+
+findings on the expression, structure and function of the
+RAG proteins and on the effects that genetic abnormalities in the RAG genes have on T and B cell development
+in humans.
+
+The V(D)J recombination
+
+process
+
+The V(D)J recombination process has been reviewed in
+detail elsewhere [l,Z]. Briefly, all V, D and J segmentsare
+flanked by recombination signalsequences(RSSs)that consist of a conserved heptamer and nonamer motif, separated
+by a spacerof 12or 23 basepairs.V(D)J recombination is initiated by RSS recognition mediated by RAG1 at the
+nonamer element, followed by recruitment of RAG2 and
+interaction with the heptamer. RAGS then nick the RSS at
+the heptamer/coding border; this processleadsto a doublestrand break (dsb), with generation of hairpins (at the coding
+end) and of blunt signal ends [3]. RAGS themselves or
+MREll, another protein active in DNA repair, mediate
+opening of the hairpin [4’,5’]. The enzyme TdT (terminal
+deoxynucleotidyl transferase)mediates random integration
+of nucleotides (N diversity) to coding ends whereas P
+nucleotides are short palindromic repeats at coding ends
+originating from an asymmetrical opening of the hairpin.
+The final step in V(D)J recombination (joining of coding
+ends) is mediated by several ubiquitously expressed proteins involved in dsb repair, suchasXRCC4, DNA ligaseIV
+and the DNA-PK (DNA-dependent protein kinase) complex, DNA-PK,,-KU70-KU80.
+
+Structure
+proteins
+
+and function
+
+of the RAG/rag
+
+The murine rag1 and rag2 proteins (here we use RAG and
+RAG to denote human genes and proteins; rag and rag to
+denote murine genesand proteins) were originally isolated
+through their ability to activate the rearrangement of an
+exogenous V(D)J recombination substrate in NIH 3T3
+fibroblasts [6,7].
+The RAG1 and RAG2 genes, highly conserved throughout
+vertebrate evolution [8], are located on human chromosome 11~13 [9] in a tail-to-tail configuration and their
+coding regions are organized in a single exon [7,10]. This
+genomic organization and the colocalization on the same
+chromosomehave suggestedthat the RAG genesoriginated as a result of a transpositional insertion. Indeed, RAG1
+and RAG2 possessa transposase-likeability that allows in
+vitro excision and insertion of an RSS-containing DNA
+segment into unrelated target DNA [ll”,lZ”].
+Both RAGS
+have an upstream untranslated exon, which probably representscellular sequencesin which the original transposon
+integrated and which subsequently evolved to confer lymphoid specific expression. For RAGZ, two different
+transcription initiation sites located in alternatively spliced
+exons have been described [lo].
+
+436
+
+Genetic
+
+Table
+
+1
+
+Components
+
+effects
+
+on immunity
+
+of the V(D)J
+
+‘recombinase’
+
+molecular
+
+Component
+
+Human
+aene locus
+
+Lymphocyte-specific
+
+components
+
+RAG1
+
+lp13
+
+T-B-
+
+RAG2
+
+lp13
+
+T- B-SCID,
+
+TdT
+
+10~23-24
+
+DNA dsb repair
+
+Human
+disease
+animal
+model
+
+SCID,
+
+machinery
+
+and their
+
+defects.
+
+Phenotype
+in addition
+V(D)J
+rearrangement
+
+or
+
+to a
+defect
+
+References
+
+OS or k.o. mouse
+OS or k.o. mouse
+k.o. mouse
+
+components
+
+KU70
+
+22q13
+
+k.o. mouse
+
+Growth
+retardation
+Radiation
+sensitivity
+No B cells, but protein
+is involved
+in lg isotype
+class switch
+Residual
+T cell generation
+Increased
+risk of lymphoma
+
+[60,61,62’1
+
+KU80
+
+2q33-35
+
+k.o. mouse
+
+Growth
+retardation
+Radiation
+sensitivity
+No B cells,
+but protein
+is involved
+in lg isotype
+class switch
+Extremely
+low T cell numbers
+
+[63-65,66*,67]
+
+DNA-PK,,
+
+8qll
+
+Mouse
+
+SCID
+
+Radiation
+sensitivity
+Protein
+is involved
+in lg
+isotype
+class switch
+
+slip mouse
+k.o. mouse
+Equine
+SCID
+
+XRCC4
+
+Ligase
+
+IV
+
+lg immunoglobulin;
+
+[68,69”,70”,71,72”,731
+
+5q13-14
+
+k.o. mouse
+
+Embryonic
+lethality
+Radiation
+sensitivity
+Apoptotic
+death
+of newly
+generated
+postmitotic
+neuronal
+ceils
+
+[74,75*-l
+
+13q33-34
+
+k.o. mouse
+
+Embryonic
+lethality
+Radiation
+sensitivity
+Apoptotic
+death
+of newly
+generated
+postmitotic
+neuronal
+cells
+
+[76’,77”,78”1
+
+k.o., knockout;
+
+TdT, terminal
+
+deoxynucleotidyl
+
+transferase.
+
+Extensive
+mutagenesis
+studies of the RAG proteins have
+allowed the definition of several domains and the identification of essential ‘core’ regions required for the recombination
+activity (Figure 1). Because of the insolubility
+of the full
+length RAG1 protein, most in vitro studies have been performed with a truncated
+form (amino acids 387-1008
+in
+humans), which is also biologically active [ 131; however the
+amino-terminal
+region may well have important functions in
+v&o, as it seems to be involved in the nuclear localization and
+in enhancement
+of the V(D)J recombination
+activity [14,15].
+In particular, four basic regions (BI, BIIa, BIIb and BIII)
+have been identified as targets for the nuclear transport protein SRP-1 [16-181. Zinc C3HC4 RING linger (ring finger
+domain in Figure la) and a C’2H2 zinc finger (zinc linger
+domain A in Figure la) domains are thought to be involved
+in RAG1 dimerization
+[14,15,19].
+The central region of RAG1 contains an evolutionarily
+conserved domain (closely related to the homeodomain
+of
+
+the Sahonella
+typriimutium
+Hin invertase) that recognizes
+the nonamer sequence [20,21]. This domain, encompassing amino acids 392-448,
+anchors
+the RAGl-RAG2
+complex to the RSS -thus
+allowing subsequent
+cleavage
+of the DNA. A second, evolutionarily
+conserved domain
+(amino acids 504-526) of RAG1 is related to the catalytic
+domain of the prokaryotic
+integrase (INT)
+site specific
+recombinase
+family - in particular
+to the Eschichia
+co/i
+FimB and FimE recombinase
+which, through
+a DNA
+inversion,
+regulate
+the turning
+on or off of the genes
+encoding
+fimbriae [ZZ]. A RAG&interacting
+domain has
+been located within a large region (amino acids 504-1008)
+of RAGl, encompassing
+the carboxy-terminal
+region within the active core [ 141.
+In contrast to RAGl, RAG2 shares only minor similarities
+with other known
+proteins.
+The
+INT
+recombinases
+require an additional
+heterodimer,
+composed of integration
+host factor proteins HimA and HimD. A comparison of the
+
+RAG
+
+Figure
+
+and
+
+RAG
+
+defects
+
+Notarangelo,
+
+Villa
+
+and
+
+Schwarz
+
+437
+
+1
+
+(a)
+
+Domain
+
+Function/homology
+
+n Core domain
+q Zinc finger domain
+
+Essential
+
+m
+
+INT-like
+
+catalytic
+
+Role
+
+B
+domain
+
+Homeodomain
+INT-like
+
+1043
+
+Zinc finger
+
+‘-
+
+HimD
+
+activity
+
+to prokaryotic
+
+integrase
+
+domain
+
+A
+
+Homodimerization
+
+q Ring finger domain
+Homodimerization
+n Basic domains I, Ila, Ilb, Ill Nuclear localization
+
+n
+
+’ HimA
+
+in catalytic
+
+Homology
+DNA-binding
+
+Domain
+
+W
+
+for V(D)J recombination
+
+Core
+
+Function/homology
+domain
+
+Essential
+
+for V(D)J recombination
+
+w
+
+HimA
+
+Homology
+
+to bacterial
+
+integration
+
+host factor
+
+w
+
+HimD
+
+Homology
+
+to bacterial
+
+integration
+
+host factor
+
+0
+
+Acidic
+
+Regulatory
+
+domain
+
+domain
+
+Current
+
+Opinion
+
+in lmmunoloqy
+
+Structure
+of the human
+RAG1
+and RAG2
+proteins.
+(a) Schematic
+representation
+of the human
+RAG1
+protein.
+The core domain
+is located
+at the carboxyl
+terminus
+of the protein.
+The INT-like
+catalytic
+domain
+shows
+homology
+to the bacterial
+integrases.
+The a-helix
+homeodomain
+is involved
+in DNA-binding.
+Homodimerization
+of RAG1
+requires
+the
+
+ring finger
+domain
+and the zinc finger
+domain
+A. The basic domains
+interact
+with SRP-1.
+(b) Schematic
+representation
+of the human
+RAG2
+protein.
+The core domain
+of RAG2
+is located
+at the amino
+terminus.
+HimA and HimD are regions
+that show
+homology
+with the bacterial
+integration
+host factor.
+
+amino acid sequences
+of RAG2 with E. COLT and
+5’. f&z~mmutium HimA and HimD reveals homologous
+regions. The HimA-homologous
+region maps to residues
+14-141 of RAG2 whereas the HimD-like
+region locates to
+amino acids 321446 [ZZ]. The active core of RAG2 is
+located in the first three quarters of the sequence (amino
+acids l-382) [23]. Mutations in this region severely affect
+RAG2 function. The region that spans amino acids l-35.5
+shows a six-fold repeated motif of 50 amino acids related to
+the kelch/mipp motif [24”]. This motif has been implied
+to mediate protein-protein
+and DNA-protein
+interactions.
+The last quarter of RAG2 is highly conserved among
+species and contains a plant-homeodomain-finger-like
+motif, thought to mediate association with chromatin proteins [24”]. Although apparently the carboxy-terminal
+region of RAG2 is not required for in vitro recombination,
+it has been recently suggested that it is essential for effcient recombination
+of heavy-chain
+segments - for
+example VH-to-DHJH recombination - whereas it is dispensable for DH-to-JH rearrangement [25-l.
+
+primary B lymphopoiesis
+is mostly unknown.
+Since a
+large part of this control takes place at the level of transcription initiation, a search for c&-acting sequences of
+the human and murine RAG and rag genes has been initiated [ 10,26-281.
+
+RAG expression
+
+and regulation
+
+The careful orchestration of V(D)J gene rearrangement
+events and their confinement to certain microenvironments ensures the integrity of the genome. Therefore a
+tight temporal and spatial regulation of the V(D)J recombination machinery, including RAG expression,
+must
+govern lymphocyte development. However, the regulation of RAG expression and V(D)J recombination during
+
+The minimal basal promoter of RAG1 operating in lymphoid and nonlymphoid
+cells has been mapped
+(nucleotides -111 to +97 relative to the position of the
+major transcriptional start site). The promoter lacks an initiator motif or a functional TATA box. A highly A/T-rich
+region in the RAG2 promoter may serve as the binding site
+for the transcription factor TFIID. Several potential recognition sites for the EZA-, Ikarosand Ets-family
+transcription factors are present within the RAG2 promoter. In addition, consensus PEPBUCBF
+and Y-box/CCAAT
+sequence motifs are detectable. Nuclear factor Y (NF-Y)
+binds to the RAG1 Y-box motif; mutations of this motif that
+abolish binding of the NF-Y transcription factor also significantly reduce RAG2 promoter activity. NF-Y can
+interact with proteins binding to CAMP-responsive
+elements. Since RAG1 expression responds to CAMP signals
+[29], it seems likely that the NF-Y site for the RAG2 promoter interacts with an as yet unidentified
+CAMP
+responsive
+element.
+&-acting
+sequences,
+that is
+enhancers that regulate tissue- and stage-specific expression of the RAGS, are presently unknown. It may well be
+that an element similar to a locus control region may govern the expression of the RAG locus.
+
+438
+
+Genetic
+
+Table
+
+2
+
+RAG
+
+mutations
+
+Disease
+TTTTTTTT-
+
+B-SCID
+B-SCID
+B-SCID
+B- SCID
+B- SCID
+B-SCIDt
+B-SCID
+B- SCID
+
+effects
+
+on immunity
+
+and their
+
+in patients
+
+Gene
+
+Mutation
+
+RAG1
+RAG1
+RAG1
+RAG7
+RAG1
+RAG2
+RAGlfRAGP
+RAG2
+
+E722K
+R774X
+
+OS
+OS
+OS
+OS
+OS
+OS
+OS
+OS
+
+RAG1
+RAG7
+RAG7
+RAG1
+RAG1
+RAG1
+RAG7
+RAG1
+
+OS
+OS
+
+RAG2
+RAG2
+
+*Recombination
+bears an Al 56V
+
+consequences
+
+frequency
+change
+
+with
+
+T- B- SClD
+
+Domain
+
+Active
+Active
+Active
+
+Y938X
+R897X
+R624H
+R229Q
+Deletion
+
+Deletion
+
+Deletion
+
+of RAG7
+C478Y
+
+or OS.
+
+and
+
+R561 H
+R396C
+R396H
+of nt 1723-l
+R396C
+Y912C
+D429G
+of nt 368-369
+
+core,
+core,
+core,
+
+RAG2
+
+735
+
+c41w
+M285R
+
+Three recent lines of evidence (detailed below) support a
+role for trans-acting transcriptional regulators, for signaltransducing molecules,or receptor-ligand
+interactions that
+regulate RAG expression.
+First, analysis of gene targeted mice indicates that several
+transcription factors may play a role in the activation of rag
+expression (reviewed in [30,31]). Amongst others, interruption of the genes for EZA, Ikaros, PAXS/BSAP or EBF
+leads to very early blocks along B or T cell development
+that are associated with lack of rag transcription.
+It is
+unclear whether the loss of transcriptional activity exerts a
+direct influence on rag transcription or whether rag transcription is indirectly abolished due to the severe block in
+lymphocyte development. Since commitment
+to the B
+lymphoid lineage occurs before and independently
+of
+VHDHJH recombination
+[32”], a careful dissection of
+early B cell progenitors in some of these animals may
+address this issue.
+
+Third, re-expression of ragl and rag,? in murine mature B
+and T lymphocytes has been demonstrated. Mature germinal center B cells with low affinity immunoglobulin
+receptors
+re-express
+rag and undergo secondary
+
+Active
+core
+predicted
+truncated
+predicted
+truncated
+predicted
+truncated
+Active
+core
+Active
+core
+Not applicable
+Active
+core
+
+to different
+polymorphism.
+
+assays
+(see references
+nt, nucleotides.
+
+activity*
+
+>l%
+Not tested
+<lo/,
+Not tested
+
+protein
+protein
+protein
+
+4%
+Not
+
+RAG2
+interaction
+Homeodomain
+(DNA binding)
+Homeodomain
+(DNA binding)
+Out of frame, predicted
+truncated
+protein
+Homeodomain
+(DNA binding)
+Active
+core
+Homeodomain
+(DNA binding)
+Loss of amino-terminal
+domain,
+due to possible
+usage
+of downstream
+ATG codon
+Active
+core
+Active
+core
+
+of RAG mutants
+were determined
+according
+in RAG7, which
+is considered
+as a functional
+
+Second, communication between lymphoid cells and stroma1 cells may activate signal-transduction
+pathways in
+lymphoid
+cells with concomitant
+activation
+of RAG
+expression. This process apparently reflects both the
+effect of stroma-derived
+cytokines
+and direct contact
+between stromal and lymphoid (or hematopoietic precursor) cells [33,343.
+
+Recombination
+
+[45]
+
+and
+
+<10/o
+tested
+<lo/o
+
+27%
+tested
+16%
+Not tested
+Not tested
+Active
+core
+8%
+Not tested
+Not
+
+7%
+22%
+[54”1).
+
++This
+
+patient
+
+also
+
+immunoglobulin-gene rearrangement [35-381. Together,
+lipopolysaccharide and IL-4 are able to induce rag expression in mature naive B cells [36]. In mice with transgenic
+TCRB chains, tolerogen mediated chronic peripheral
+selection against cells expressing a transgene for the
+TCRB leads to surface expression of endogenous TCRB
+chains with concomitant re-expression of rag2 and rag.? in
+spleen and lymph node CD4+ T cells [39”]. Peritoneal
+B-l B cells (a self-renewing population of B cells that are
+involved in autoantibody production) can transcribe rag2
+and rag2 and undergo secondary immunoglobulin-gene
+recombination [40”].
+Under the assumption that the molecular mechanisms
+involved in primary and secondary V(D)J recombination
+are similar, these models of RAG re-expression in the
+periphery or under appropriate in vitro conditions offer a
+unique opportunity to investigate the signalsthat regulate
+primary RAG expression.
+
+RAG/rag
+
+defects
+
+in humans
+
+and animals
+
+Proof of the crucial role played by rag1 and rag2 in V(D)J
+recombination and lymphoid cell development was provided by gene targeted murine models [41,42]. These
+showed that ragl-/- and rag?mice share an identical
+phenotype, with a severe and early block in differentiation
+of both T cells (at the triple negative [CD3- CD4- CD%],
+CD25+ stage) and B cells (at the B2201°CD43+ IgM-, proB stage). Lack of mature circulating T and B lymphocytes
+resembled the immunological picture of human T- BSCID (i.e. severe combined immunodeficiency in which T
+and B cells are absent). Moreover, defective V(D)J
+
+RAG and RAG
+
+recombination had been observed in infants with T- BSCID [43,44]. Based on these findings, Schwarz et al. [45]
+searched for and identified various mutations (mis-sense,
+non-sense and deletional) of the RAG genes in 6 out of 14
+patients with T- B- SCID (Table 2). All mis-sense mutations in the RAG2 gene involved
+phylogenetically
+conserved residues within the active core. The analysis of
+RAG2 showed two mutations: R229Q (mapping to the
+active core region) and C478Y (located in the carboxy-terminal region). When assayed in transient transfection
+experiments with artificial extrachromosomal
+rearrangement substrates, all these mutants were almost devoid of
+recombinational activity (O.l-1.0% of wild-type). The few
+signal- and coding-joints
+that were detected appeared
+qualitatively normal, indicating that the mechanisms of
+dsb repair are unaffected in RAG deficient individuals.
+Recently, it has been shown that mutations in either of
+the RAG2 or RAG2 genes can lead to another form of
+SCID, namely OS. This is characterized by early onset
+generalized erythrodermia,
+failure to thrive, protracted
+diarrhea, hepatosplenomegaly
+and lymphadenopathy.
+Laboratory investigations disclose eosinophila, hypoprotidemia with low serum immunoglobulins
+but elevated
+IgE, lack of circulating B cells and a variable number of
+mature, activated, oligoclonal and functionally impaired
+T cells with a skewed Th2 phenotype [46-50,51’,52’].
+Due to overwhelming
+infections and severe metabolic
+disturbances,
+the disease is rapidly fatal unless treated
+by allogenic bone marrow transplantation
+[53]. The
+demonstration
+of a restricted T cell repertoire in OS
+patients and the occurrence of OS and T- B- SCID in
+two siblings [46] prompted us to investigate RAG gene
+mutations in OS; all seven OS patients examined showed
+mutations in both alleles of either RAG2 (six cases) or
+RAG2 (one case) [54”]. In all cases, at least one of the
+mutant alleles was represented by a mis-sense mutation.
+The hypothesis that OS results from mutant RAG alleles,
+which retain partial V(D)J activity, was proven by biochemical analysis that showed that mutations in different
+domains affect various functions of the protein - such
+as recognition and binding to the nonamer (as for the
+R396H mutant), nonamer-binding
+and RAG1 homodimerization (D429G) or interaction with RAG2 (R561H).
+Residual activity in a recombination assay in the 293 cell
+line was observed for all these mutants. Only one patient
+showed two mis-sense
+RAG2 mutations
+(C41W and
+M285R) that mapped to a region of the core domain,
+which is thought to interact with RAG1 [24”].
+Taken together, these findings suggest that mutations that
+abolish the V(D)J recombination lead to a complete block of
+T and B cell differentiation-resulting
+in a T- B- SCID
+phenotype. On the contrary, mutations that impair but do
+not abolish the V(D)J recombination process are responsible
+for the Omenn phenotype. The relative proportion of these
+phenotypes (OS or T- B- SCID) among patients with RAG
+defects appears to vary from center to center. According to
+
+Figure
+
+defects
+
+Notarangelo,
+
+Villa
+
+and
+
+Schwarz
+
+439
+
+2
+
+Continuity
+
+SCID
+
+OS
+
+Clinical
+
+in RAG
+
+disease?
+
+deficiency?
+
+Health
+
+Current
+
+Opinion
+
+in Immunology
+
+Genotype
+to phenotype
+correlation
+in RAG defects.
+The phenotypic
+consequences
+of RAG gene mutations
+that differently
+affect
+RAG
+protein
+function
+are shown
+in the diagram.
+Mutations
+that abrogate
+RAG function
+result
+in SCID,
+with lack of T and B cells. Mutations
+that
+allow for partial
+RAG function
+(l-25%
+of normal)
+have been shown
+to
+cause
+OS. Individuals
+who are heterozygous
+for severe
+RAG mutations
+are healthy.
+The possibility
+that mutations
+that lead to less severe
+functional
+defects
+of the RAG proteins
+(i.e. between
+25 and 50% of
+normal)
+may result
+in clinical
+problems
+(e.g. autoimmunity)
+has not
+been investigated
+yet.
+
+the molecular and biochemical results, it can be hypothesized that OS is the result of a defect in the formation of the
+stable complex formed by RSS-RAGl-RAG2
+and other
+proteins whereas complete impairment of the endonuclease
+activity of the same proteins results in T- B- SCID.
+
+Defects
+
+in V(D)J components
+
+other
+
+than
+
+RAG
+
+Several recent reports extensively review the biochemical
+pathways involved in the end-joining processes of V(D)J
+recombination and dsb repair [55’-57’1. The crucial role
+played by dsb repair components (KU70, KU80, DNAPK,-,,
+DNA
+ligase IV and XRCC4)
+in V(D)J
+recombination and lymphoid cell development is illustrated by naturally occurring mutants (murine and equine
+SCID) and gene targeted models in animals (Table 1).
+A common feature of these mutant animals, also shared by
+a subgroup of patients with T- B- SCID not due to RAG
+defects, is the increased sensitivity to ionizing radiation.
+However no defects have been identified in any of the
+human dsb repair components in human SCID ([58”];
+K Schwarz, A Villa, unpublished data), suggesting that
+additional proteins may be involved in human V(D)J
+recombination and dsb repair - a conclusion also supported by fractionation studies of human cell extracts for DNA
+end-joining components [59”].
+
+Conclusions
+
+and perspectives
+
+The knowledge that mutations of the RAG genes determine different forms of immune deficiency in humans has
+important implications and raises new questions. It confirms that undisturbed generation of the repertoires of
+T cells and B cells is required to generate effective immune
+responses. The observation that hypomorphic RAG alleles
+
+440
+
+Genetic
+
+effects
+
+on immunity
+
+allow for T cell development
+but not for B cell development indicates
+that, for yet unknown
+reasons, B cell
+differentiation
+relies more strictly on intact V(D)J recombination machinery
+- as also indicated
+by kz~70-/- mice
+[60,61]. The mechanisms that contribute
+to the restricted T
+cell repertoire
+of OS patients are also poorly understood.
+While it has been recognized
+that the distribution
+of predominantly
+expressed TCR sequences varies from tissue to
+tissue [Sl’], it is unknown
+whether
+the presence of few
+‘I‘CR specificities
+occurs through
+thymic
+selection
+or
+whether
+it reflects (auto)antigen
+driven amplification
+of
+few clones (out of an otherwise polyclonal repertoire)
+in the
+periphery. A thymic defect may be suggested by the observation that OS like features were observed in patients with
+other forms of congenital
+immune deficiency and aberrant
+thymic structure, such as DiGeorge
+syndrome [SZ’]. Additionally, it remains to be defined whether the mutant RAG
+alleles that determine
+OS preferentially
+bind (and thus
+select) specific TCR gene segments.
+It also remains to be seen whether RAG alleles that result in
+a recombinational
+activity
+between
+that detected
+in
+patients with OS (145%
+of wild-type)
+and in healthy heterozygous carriers (50%) produce any significant phenotype
+(Figure 2). In particular, the observation that many of the
+clinical features of OS resemble autoimmune
+manifestations raises the question of whether other RAG mutations
+may result in autoimmune
+diseases in humans that are
+determined
+(or contributed
+to) genetically.
+
+Acknowledgements
+We thank
+all contributors
+in the human
+primary
+immunodeficiency
+field
+and in the antigen-rccepror
+rearrangement
+field.
+We apologize
+to those
+whose work is not cited due IO space limitation
+of the review.
+We thank
+A Jacobs for excellent
+secretarial
+assistance.
+This work was supported
+by
+Biomedicine
+2 gram
+BMH
+CT
+98-3007
+(to
+LDN
+and
+KS),
+the
+Bundesministerium
+fiir Bildung
+und Forschung
+grant IZKF
+Ulm, CO5 (to
+KS),
+Telethon
+(grants
+E.668
+to LDN
+and
+E.495
+to AV),
+Minisrro
+dell’lJniversit8
+e dela Ricerca
+Scientifica
+e ‘I&hnologica
+(to LDN)
+and
+Fondazione
+Cariplo
+(n. 30 to AV).
+
+References
+
+and recommended
+
+Papers
+of particular
+have been highlighted
+
+interest,
+as:
+
+published
+
+within
+
+5.
+.
+
+Paul1 TT, Gellert
+M: The 3’ to 5’ exonuclease
+activity
+of Mrell
+facilites
+repair
+of Dna double-strand
+breaks.
+MO/ Cel 1998,
+1:969-979.
+This paper
+provides
+evidence
+that the Mrel 1 protein
+also participates
+opening
+of the hairpin
+during
+V(D)J recombination.
+6.
+
+Schatz
+DG, Oettinger
+MA, Baltimore
+D: The V(D)J
+activating
+gene Ragl.
+Cel 1989, 59:1035-l
+048.
+
+7.
+
+Oettinger
+adjacent
+Science
+
+8.
+
+Bernstein
+RM, Schluter
+SF, Bernstein
+H, Marchalonis
+JJ: Primordial
+emergence
+of the recombination
+activating
+gene 1 (Ragi):
+sequence
+of the complete
+shark gene indicates
+homology
+to
+microbial
+integrases.
+Proc Nat/ Acad Sci USA 1996,
+93:9454-9459.
+
+9.
+
+Oettinger
+MA, Stanger
+B, Schatz
+DG, Glaser
+T, Cal K, Housman
+D,
+Baltimore
+D: The recombination
+activating
+genes,
+Rag1 and Rag2,
+are on chromosome
+11 p in humans
+and chromosome
+2p in mice.
+lmmunogenefics
+1992, 35:97-i
+01.
+
+10.
+
+Zarrin AA, Fong I, Malkin L, Marsden
+P, Berinstein
+NL: Cloning
+and
+characterization
+of the human
+recombination
+activating
+gene 1
+(Rag I) and Rag2 promoter
+regions.
+J lmmunoll997,
+159:4382-4394.
+
+period
+
+of review,
+
+12.
+..
+See
+
+2.
+
+Gellert
+M: Recent
+Adv lmmunoll997,
+
+3.
+
+VanGent
+establish
+85:107-l
+
+4.
+.
+
+advances
+64139-64.
+
+of V(D)J
+80.
+
+recombination.
+
+in understanding
+
+V(D)J
+
+DC, Ramsden
+DA, Gellert
+the 12/23
+rule in V(D)J
+13.
+
+M: The Rag1
+recombination.
+
+Hiom K, Melek M, Gellert
+Rag2 proteins:
+a possible
+Cel 1998, 94:463-470.
+annotation
+[l l*‘l.
+
+M: Dna transposition
+source
+of oncogenic
+
+by the Rag1
+banslocations.
+
+and
+
+Van Gent DC, McBlane
+JF, Ramsden
+DA, Sadofsky
+MJ, Hesse JE,
+Gellert
+M: Initiation
+of VDJ recombination
+in a cell-free
+system.
+Cel 1995, 81:925-934.
+
+14.
+
+McMahan
+CJ, Sadofsky
+MJ, Schatz
+DG: Definition
+of Rag1 that is important
+for coimmunoprecipitation
+J lmmunol
+1997, 158:2202-2210.
+
+15.
+
+Rodgers
+KK, Bu 2, Fleming
+JE: A zinc binding
+domain
+J MO/ Bioll996,
+260:70-84.
+
+16.
+
+Cortes
+amino
+SRPl.
+
+17.
+
+Cuomo
+CA, Oettinger
+for VDJ recombination.
+
+18.
+
+Spanopoulou
+E, Cortes
+P, Huang E, Shih C, Silver D, Svec P,
+Baltimore
+D: Localization,
+interaction
+and RNA-binding
+properties
+of the V(D)J recombination
+activating
+proteins
+Rag1 and Rag2.
+immunity
+1995, 3:715-726.
+
+19.
+
+Belon SF, Rodgers
+K, Schatz
+DG, Coleman
+structure
+of the Rag1 dimerization
+domain
+binding
+motifs
+including
+a novel binuclear
+1997, 7:586-591.
+
+20.
+
+Spanopoulou
+E, Zaitseva
+F, Wang
+Panayotou
+G: The homeodomain
+parallel
+mechanisms
+of bacterial
+1996, 87:263-276.
+
+21.
+
+Difiliooantonio
+Sch&z
+DG:
+recruitment
+87:253-262.
+
+22.
+
+Bernstein
+R, Schluter
+SF, Bernstein
+H, Marchalonis
+JJ: Primordial
+emergence
+of the recombination
+activating
+gene 1 (RAG1 ):
+sequence
+of the complete
+shark gene indicates
+homology
+to
+microbial
+integrases.
+Proc Nat/ Scad Sci USA 1996,
+93:9454-9459.
+
+23.
+
+Sadofsky
+MJ, Hesse JE, Gellert
+M: Definition
+Rag2 that is functional
+in VDJ recombination.
+1994, 22:1805-l
+809.
+
+recombination.
+
+and Rag2 proteins
+Cel 1996,
+
+Besmer
+E, Mansilla-Soto
+J, Cassard
+S, Sawchuck
+DJ, Brown G,
+Sadofsky
+M, Lewis SM, Nussenzweig
+MC, Cortes
+P: Hairpin
+coding
+end opening
+is mediated
+by Rag1 and Rag2 proteins.
+MO/ Cel
+1998, 2:817-828.
+This elegant
+study shows
+that rag1 and rag2 are involved
+in hairpin
+opening. Mutations
+in either
+rag7 or rag2 can interfere
+with this process,
+suggesting
+that rags have a single
+active
+site that catalyzes
+several
+distinct
+DNA cleavage
+reactions.
+
+D: Rag1 and Rag2,
+V(D)J recombination.
+
+13.
+
+of special
+interest
+**of outstanding
+interest
+Bogue M, Roth DB: Mechanism
+Curr Opin lmmunol1996,
+8:175-l
+
+C, Baltimore
+activate
+
+Agrawal
+A, Eastman
+Q, Schatz
+D: Transposition
+mediated
+by Rag1
+and Rag2 and its implications
+for the evolution
+of the immune
+system.
+Nature
+1998, 394:744-751.
+This report (together
+with 112’.J) shows that rag proteins
+can drive the Insertion of cleaved
+recombination
+into new DNA sites in a transpositional
+reaction.
+
+l
+
+1.
+
+MA, Schatz
+DG, Gorka
+genes
+that synergistically
+1990,
+248:1517-l
+523.
+
+recombination
+
+11.
+..
+
+reading
+the annual
+
+in
+
+of a large region
+of Rag2.
+
+KG, Schatz
+DG, Engelman
+involved
+in the dimerization
+
+DM, Coleman
+of Ragl.
+
+P, Ye ZS, Baltimore
+D: Rag1 interacts
+with the repeated
+acid motif of the human
+homologue
+of the yeast protein
+Proc Nat/ Acad Sci USA 1994, 91:7633-7637.
+MA: Analysis
+of regions
+of Rag2
+Nucleic
+Acids Res 1994, 22:181
+
+important
+O-l 814.
+
+JE, Steitz TA: Crystal
+reveals
+multiple
+zinccluster.
+Nat Struct Biol
+
+F-H, Santagata
+S, Baltimore
+D,
+region
+of Rag1 reveals
+the
+and V(D)J recombination.
+Cel
+
+M. McMahan
+CJ. Eastman
+QM. Soanoooulou
+Rag:1 mediates
+signal
+sequence
+ieco&ition
+of Rag-2 in V(D)J recombination.
+Cel 1996,
+
+of a core
+Nucleic
+
+region
+Acids
+
+E.
+and
+
+of
+Res
+
+RAG and RAG defects
+
+24.
+..
+
+Notarangelo,
+
+Villa
+
+and
+
+Schwarz
+
+441
+
+Cal ebaut
+I, Mornon
+JP: The VDJ recombination
+activating
+protein
+rag2 consists
+of a six-bladed
+propeller
+and PHD fingerlike
+domain,
+as revealed
+by sequence
+analysis.
+Cel MO/ Life Sci 1998,
+54:880-891.
+Using
+sensitive
+methods
+of protein
+domain
+structure
+analysis,
+the authors
+show that the active core of rag2 is composed
+of a six-fold
+repeat related
+to
+kelch/mipp
+motifs and that the last quarter
+can potentially
+interact
+with chromatin components.
+
+41.
+
+Mombaerts
+P, lacomini
+J, Johnson
+RS, Herrup
+Papaioannou
+VE: Rag1 -deficient
+mice have
+T lymphocytes.
+Cel 1992, 68:869-877.
+
+42.
+
+Shinkai
+Y, Rathbun
+G, Lam K-P, Oltz EM, Stewart
+V, Mendelsohn
+M,
+Charron
+J, Datta M, Young F, Stall AM, Alt F: RagZ-deficient
+mice
+lack mature
+lymphocyte&
+owing
+to inability
+to-initiate
+V(D)
+rearrangement
+Cel 1992, 68:855-867.
+
+25.
+
+43.
+
+Abe T, Tsuge I, Kamachi
+Y, Torii S, Utsumi
+K, Akahori
+Y, lchihara
+Kurosawa
+Y, Matsuoka
+H: Evidence
+for defects
+in V(D)J
+rearrangements
+in patients
+with severe
+combined
+immunodeficiency.
+J lmmunol
+1994,152:5504-55
+13
+
+44.
+
+Schwarz
+K, Hansen-Hagge
+TE, Knobloch
+C, Friedrich
+W, Kleihauer
+E,
+Bartram
+CR: Severe
+combined
+immunodeficiency
+@CID)
+in man: B
+cell-negative
+(B-j SCID patients
+exhibit
+an irregular
+recombination
+pattern
+at the J, locus. J Exp Med 1991,174:1039-l
+048.
+
+45.
+
+Schwarz
+K, Gauss GH, Ludwig
+L, Pannicke
+U, Li Z, Lindner
+D, Friedrich
+W, Seger RA, Hansen-Hagge
+TE, Desiderio
+S et a/.: Rag mutations
+in
+human
+B cell-negative
+SCID. Science
+1996, 274:97-99.
+
+46.
+
+De Saint-Basile
+G, Le Deist F, De Villartay JP, Cerf-Bensussan
+N, Journet
+0, Brousse
+N, Griscelli
+C, Fischer A: Restricted
+heterogeneity
+of T
+lymphocytes
+in combined
+immunodeficiency
+with hypereosinophilia
+(Omenn’s
+syndrome).
+J C/in /west 1991,87:1352-l
+359.
+
+47.
+
+Schandene
+L, Ferster A, Mascart-Lemone
+F, Crusiaux
+A, Gerard
+C,
+Marchant
+A, Lybin M, Velu T, Sariban
+E, Goldman
+M: T helper
+2-like
+cells and therapeutic
+effects
+of interferon
+gamma
+in combined
+immunodeficiency
+with hypereosinophilia
+(Omenn’s
+syndrome).
+Eur J lmmunoll993,
+23:56-60.
+
+48.
+
+Chilosi
+M, Facchetti
+F, Notarangelo
+LD, Romagnoni
+S, Del Prete G,
+Almerigogna
+F, De Carli M, Piuolo
+G: CD30
+cell expression
+and
+abnormal
+soluble
+CD30 serum
+accumulation
+in Omenn’s
+syndrome:
+evidence
+for a T helper-2
+mediated
+condition.
+Eur
+J lmmunol1996,
+26:329-334.
+
+49.
+
+Brugnoni
+Notarangelo
+Omenn’s
+
+50.
+
+Harville
+TO, Adams
+DM, Howard
+TA, Ware RE: Oligoclonal
+expansion
+of CD45RO+
+T lymphocytes
+in Omenn
+syndrome.
+J C/in lmmunol
+1997, 17:322-332.
+
+Kirch SA, Rathbun
+GA, Oettinger
+MA: Dual role of Rag2 in V(D)J
+recombination:
+catalysis
+and regulation
+of ordered
+lg gene
+assembly.
+EM60
+J 1998,
+17:4881-4886.
+This is the first observation
+that the carboxyl
+terminus
+of rag2 is important
+in
+the regulation
+of V,-to-D,JH
+rearrangement,
+which
+represents
+a primary
+point of regulation
+in immunoglobulin
+gene assembly.
+
+.
+
+26.
+
+27.
+
+Kurioka
+H, Kishi
+Dohi K, Muraguchi
+promoter
+forthe
+33:1059-l
+066.
+
+H, lsshiki
+H, Tagoh H, Mori K, Kitawaga
+T, Nagota
+T,
+A: Isolation
+and characterization
+of a TATA-less
+human
+RAG-1 gene. MO/ /mmuno/l996,
+
+Brown ST, Miranda
+GA, Galic Z, Hartmann
+JZ, Lyon CJ, Aguilera
+Regulation
+of the RAG-l
+promoter
+by the NF-Y transcription
+factor.
+J lmmunol1997,
+158:5071-5074.
+
+28.
+
+Fuller
+Rag1
+
+K, Storb
+promoter.
+
+U: Identification
+Mol Immunol
+
+and
+1998,
+
+characterization
+34:939-954.
+
+29.
+
+Menetski
+cell lines
+SC; USA
+
+30.
+
+Reya T, Grosschedl
+R: Transcriptional
+differentiation.
+Gun Opin lmmunol
+
+regulation
+of B-cell
+1998,
+IO:1 58-165.
+
+31.
+
+Clevers
+H, Ferrier P: Transcriptional
+development.
+Gun Opin lmmunol
+
+control
+during
+T-cell
+1998, IO:1 66-175.
+
+JP, Gellert
+M: V(D)J recombination
+is increased
+by agents
+that elevate
+1990, 87:9324-9328.
+
+RJ:
+
+of the murine
+
+activity
+in lymphoid
+CAMP. froc Nat/ Acad
+
+32.
+Allman
+D, Li J, Hardy RR: Commitment
+to the B lymphoid
+lineage
+..
+occurs
+before
+D,-J,
+recombination.
+J Exp Med 1999,
+189:735-740.
+In this study,
+B cell development
+stages
+that precede
+the initiation
+of
+VHDHJCl recombination
+are identified
+in wild-type
+as well as in rang/- and
+Jim’- &ice. These early progenitor
+cells are ndt pluripotent
+but arecommitted solely to B cell development.
+Thus B cell commitment
+precedes,
+and is
+independent
+of, V(D)J recombination.
+33.
+
+Tagoh H, Kishi H, Okumura
+A: Induction
+of recombination
+human
+lymphoid
+progenitor
+signals
+from stromal
+cells
+
+A, Kitayawa
+T, Nagata T, Mori K, Mureguchi
+activating
+gene expression
+in a
+cell line: requirement
+of two separate
+and cytokines.
+Blood 1996,88:4463-4473.
+
+34.
+
+Gaffney
+PM, Lund J, Miller JS: FLT-3 ligand
+and marrow
+stroma
+derived
+factors
+promote
+CDB-f, CD36, CD3&
+and RAG-2 gene
+expression
+in primary
+human
+CD34+
+Lin- DR- marrow
+progenitors.
+Blood
+1998,
+91 :I 662-i 670.
+
+35.
+
+Han S, Zheng
+lymphocytes:
+Science
+1996,
+
+36.
+
+Hikida M. Mori M. Takai T. Tomochika
+K-J. Hamatami
+K. Ohmori
+H:
+Reexpression
+oi RAG1 and RAG2 genes
+in activated
+mature
+mouse
+B cells. Science
+1996, 274:2092-2094.
+
+37.
+
+Papavasiliou
+F, Casel as
+R, Suh H, Qin X-F, Besmer
+E, Pelanda
+Nemazee
+D, Rajewski
+K, Nussenzweig
+MC: V(D)J recombination
+mature
+B cells: a mechanism
+for altering
+antibody
+responses.
+Science
+1997,278:298-301.
+
+38.
+
+B, Schatz
+DG, Spanopoulou
+RAG1 and RAG2 expression
+274:2094-2097.
+
+E, Kelsoe G: Neoteny
+in germinal
+centers.
+
+Y,
+
+D, Airb P, Facchetti
+F, Blanzuoli
+L, Ugazio AG, Cattaneo
+R,
+LD: In vitro cell death
+of activated
+lymphocytes
+in
+syndrome.
+Eur J lmmunoll997,
+27:2765-2773.
+
+51.
+.
+
+Rieux-Laucat
+F, Bahadoran
+P, Brousse
+N, Selz F, Fischer
+A, Le Deist F,
+De Villartay
+JP: Highly
+restricted
+human
+T cell repertoire
+in
+peripheral
+blood
+and tissue-infiltrating
+lymphocytes
+in Omenn’s
+syndrome.
+J C/in /west 1998,
+102:3 12-321.
+This paper demonstrates
+that patients
+with OS exhibit
+a highly
+restricted
+..
+T cell repertoire,
+with dltterent
+predominant
+specltlcltles
+In dltterent
+tissues
+implying
+a potential
+(auto)antigen
+driven
+peripheral
+expansion
+of T cell
+clones
+as a major determinant
+of the autoimmune
+features
+of the disease.
+in
+
+R,
+in
+
+Hikida M, Ohmori
+H: Rearrangement
+of 1 light chain genes
+in mature
+B cells in vitro and in viva: function
+of reexpressed
+tecombinationactivating
+gene products.
+J Exp Med 1998, 187:795-799.
+
+39.
+..
+
+McMahan
+CJ, Fink PJ: RAG reexpression
+and DNA recombination
+at T cell receptor
+loci in peripheral
+CD4+ T cells.
+immunity
+1998,
+9:637-647.
+Using a transgeneic
+mouse
+model, the authors
+demonstrate
+that peripheral
+CD4+ T cells (most probably
+germinal-center
+T cells)
+are able to undergo
+secondary
+TCRP rearrangement.
+By this mechanism,
+CD4+ T cells with low
+affinity
+TCRs may be rescued
+from apoptosis.
+40.
+l *
+
+K, Tonegawa
+S,
+no mature
+6 and
+
+Qin X-F, Schwers
+S, Yu W, Papavasiliou
+F, Suh H, Nussenzweig
+A,
+Rajewski
+K, Nussenzweig
+MC: Secondary
+V(D)J recombination
+in
+B-l cells. Nature
+1999, 397:355-359.
+This paper demonstrates
+that murine
+peritoneal
+B-l cells (a population
+of
+B lymphocytes
+that are predisposed
+to autoantibody
+production)
+can
+express
+the ragl and rag2 genes
+and undergo
+secondary
+V(D)J recombination.
+The authors
+propose
+that
+secondary
+immunoglobulin-gene
+rearrangements
+outside
+organized
+lymphoid
+organs
+may contribute
+to the
+development
+of autoiinmunity.
+
+52.
+.
+
+Brooks
+EG, Filipovich
+AH, Padgett
+JW, Mamlock
+R, Goldblum
+RM:
+T cell receptor
+analysis
+in Omenn’s
+syndrome:
+evidence
+for defects
+in gene rearrangement
+and assembly.
+Blood
+1999, 93:242-250.
+In addition
+to confirming
+that the T cell repertoire
+is restricted
+in patients
+with
+OS, the authors
+provide
+evidence
+for aberrant
+V(D)J recombination
+and also
+show that the clinical
+and immunological
+features
+of OS may arise from different
+conditions
+associated
+with severely
+disturbed
+thymic
+architecture
+including
+DiGeorge
+syndrome.
+53.
+
+Gomez
+L. LeDeist
+F. Blanche
+S. Cavazzana-Calvo
+M. Griscelli
+Fischer
+A: Treatment
+of OmenA
+syndrome
+by bon& marrow
+transplantation.
+J Pediafr
+1995, 127:76-81.
+
+C.
+
+54.
+*
+
+Villa A, Santagata
+S, Boui
+F, Giliani S, Frattini A, lmberti L, Benerini
+Gatta L, Ochs HD, Schwarz
+K, Notarangelo
+L et al.: Partial
+V(D)J
+recombination
+activity
+leads to Omenn
+syndrome.
+Cel 1998,
+93:885-896.
+This paper
+demonstrates
+that hypomorphic
+RAG7
+and
+RAG2
+alleles
+cause
+OS in humans.
+Careful
+biochemical
+analysis
+of the mutants
+indicates that OS is due to mutations
+that impair
+formation
+of a stable
+complex between
+target
+DNA, RAG1
+and RAG2
+in the initial
+stages
+of the
+v(D)J recombinat&
+process.
+l
+
+55.
+Grawunder
+U, West RB, Lieber MR: Antigen
+receptor
+gene
+.
+rearranaement.
+Gun Ooin lmmunoll998.
+10:172-l
+80.
+This report
+(together
+with [5&,57’1)
+summarizes
+the lymphocyte-specific
+well as the dsb-repair
+components
+of the V(D)J recombination
+machinery.
+addition,
+models
+for a mechanistic
+understanding
+of the V(D)J biochemistry
+are discussed
+56.
+Lee
+
+Jeggo PA: DNA breakage
+38:185-218.
+annotation
+155’1.
+
+and
+
+repair.
+
+Adv
+
+Genet
+
+1998,
+
+as
+In
+
+442
+
+57.
+.
+See
+
+Genetic
+
+effects
+
+Jeggo PA: Identification
+double-strand
+breaks
+15O(suppl
+5):80-91.
+annotation
+[55-I.
+
+on
+
+immunity
+
+of genes
+involved
+in mammalian
+cells.
+
+gens are necessary
+for codingand signal-joint
+formation,
+DNA-PK,,
+is only
+required
+for coding-joint
+formation.
+In addition,
+this study supports
+the notion
+that there is a DNA-PK,;independent
+nonhomologous
+end-joining
+pathway.
+
+in repair
+of DNA
+Radiaf
+Res 1998,
+
+58.
+l .
+
+Nicolas
+N, Moshous
+D, Cavazzana-Calve
+M, Papadopoulo
+D, De
+Chasserat
+R, Le Deist F, Fischer
+A, De Villartay
+JP: A human
+severe
+combined
+immunodeficiency
+(SCID)
+condition
+with increased
+sensitivity
+to ionizing
+radiations
+and impaired
+V(D)J
+rearrangements
+defines
+a new DNA recombination/repair
+deficiency.
+J Exp Med 1998, 188:827-834.
+This study emphasizes
+the existence
+of a human T-cell-negative
+and B-cellnegative
+SCID with radiation
+sensitivity
+and V(D)J recombination
+deficiency
+but without
+defects
+in DNA-PK
+components,
+XRCC4
+or ligase IV. Based on
+these
+observations,
+the authors
+suggest
+that additional
+factors
+may be
+involved
+in V(D)J recombination
+or DNA repair.
+
+59.
+Baumann
+P, West SC: DNA-end
+joining
+catalyzed
+by human
+cell
+0
+free extracts.
+Proc Nat/ Acad Sci USA 1998, 95:i 4066-l
+4070.
+It is shown
+that cell-free
+extracts
+from human
+lymphoid
+cells use KU70,
+KU80,
+DNA-PK,,,
+XRCC4
+and ligase
+IV for the DNA nonhomologous
+endjoining
+(NHEJ)
+process.
+Fractionation
+studies
+of the extracts
+reveal
+the
+necessity
+for as yet unknown
+factors
+in the NHEJ pathway.
+l
+
+60.
+
+Ouyang
+H, Nussenzweig
+A, Kurimasa
+A, Soares V, Li X, CordonCardo
+C. Li W, Cheono
+N, Nussenzweig
+M, lliakis G et a/.: Ku70 is
+required
+for DNA repair
+but not for T cell antigen
+receptor
+gene
+recombination
+in ho.
+J Exp Med 1997, 186:921-929.
+
+61.
+
+Gu Y, Seidl KJ, Rathbun
+GA, Zhu C, Manis JP, van der Steop N,
+Davidson
+L, Cheng HL, Sekiguchi
+JM, Frank K: Growth
+retardation
+and leaky SCID phenotype
+of KulO-deficient
+mice. immunity
+1997,
+7:653-665.
+
+Manis JP, Gu Y, Lansford
+R, Sonoda
+E, Ferrini
+R, Davidson
+L,
+Rajewski
+K, Alt FW: Ku70 is required
+for late B cell development
+and immunoglobulin
+heavy
+chain class switching.
+I Exp Med
+1998,
+187:2081-2089.
+prove
+that the KU70
+antigen
+is involved
+in the site-specific
+The authors
+.
+recombrnatron
+process
+ot tmmunoglobulrn
+heavy-charn
+class swrtchrng.
+
+Taccioli
+GE, Amatucci
+AG, Beamish
+HJ, Gell D, Xiang XH, Torres
+Arzayus
+MI, Priestly
+A, Jackson
+SP, Marshak
+Rothstein
+A, Jeggo PA,
+Herrera
+VLM: Taroeted
+disruotion
+of the catalvtic
+subunit
+of the
+DNA-PK
+gene in-mice
+confers
+severe
+combined
+immunodeficiency
+and radiosensitivity.
+immunity
+1998, 9:355-366.
+Targeted
+disruption
+of the Prkdc gene in mice confirms
+its function
+for coding-joint
+formation
+in V(D)J recombination.
+Although
+SCID mice are defective in the frkdc
+gene, they show subtle differences
+in thymic development
+when compared
+with DNA-PK,,-null
+mutants.
+
+l
+
+70.
+.
+
+71,
+
+Zhu C, Bogue MA, Lin DS, Hasty P, Roth DB: Ku86-deficient
+exhibit
+severe
+combined
+immunodeficiency
+and defective
+of V(DjJ recombination
+intermediates.
+Cel 1996,86:379-389.
+
+mice
+processing
+
+64.
+
+Nussenzweig
+Nussenzweig
+immunoglobulin
+
+65.
+
+Nussenzweig
+A, Sokol K, Burgmann
+P, Li L, Li GC: Hypersensitivity
+of KuBO-deficient
+cell lines and mice to DNA damage:
+the effects
+of ionizing
+radiation
+on growth
+survival
+and development.
+froc
+Nat/ Acad Sci USA 1997, 94:i 3588-l
+3593.
+
+Bogue
+MA, Jhappan
+C, Roth DB: Analysis
+of variable
+(diversity)
+joining
+recombination
+in DNA dependent
+protein
+kinase
+(DNAPK)-deficient
+mice reveals
+DNA-PK-independent
+pathways
+for
+both signal
+and coding
+joint formation.
+Proc Nat/ Acad Sci USA
+1998, 95:15559-l
+5564.
+The authors
+demonstrate
+that a chance
+transgene
+inactivation
+of the Prkdc
+gene causes
+V(D)J recombination
+defects
+and suggest
+the existence
+of two
+pathways
+for signaland coding-joint
+formation:
+a faithful,
+efficient
+DNAPK,,-dependent
+pathway
+and an inefficient,
+error-prone
+DNA-PK,;independent pathway
+for signal-joint
+generation.
+For coding-joints,
+the authors
+hypothesize
+about
+a DNA-PK,,-independent
+nonhomologous
+end-joining
+pathway
+for ‘privileged’
+recombination
+sites.
+73.
+
+Wiler R, Leber R, Moore BB, van Dyk LF, Perryman
+LE, Meek K:
+Equine
+severe
+combined
+immunodeficiency:
+a defect
+in V(D)J
+recombination
+and DNA-dependent
+protein
+kinase
+activity.
+Proc
+Nat/ Acad Sci USA 1995, 92:l 1485-l
+1489.
+
+74.
+
+Li Z, Otevrel
+T, Gao Y, Cheng
+H-L, Seed B, Stamato
+TD, Taccioli
+GE,
+Alt FW: The XRCC4
+gene encodes
+a novel protein
+involved
+in
+DNA double-strand
+break repair
+and V(D)J recombination.
+Cel
+1995, 83:1079-l
+089.
+
+75.
+..
+
+Gao Y, Sun Y, Frank KM, Dikkes P, Fujiwara
+Y, Seidl KJ, Sekiguchi
+JM,
+Rathbun
+GA, Swat W, Wang J et a/.: A critical
+role for DNA endjoining
+proteins
+in both lymphogenesis
+and neurogenesis.
+Cel
+1998,
+95:891-902.
+The authors demonstrate
+that XRCC4
+is required for nonhomologous
+end-joining.
+This study reveals in addition
+the necessity
+of XRCC4
+and ligase IV during neuronal development
+and pushes forward the interesting
+question
+about the cause
+and physiologic
+relevance
+of DNA-dsbs
+during neurogenesis.
+
+A, Chen C, Da Costa Soares
+V, Sanchez
+M, Sokol K,
+MC, Li GC: Requirement
+for Ku80 in growth
+and
+V(D)J recombination.
+Nature
+1996,
+382:551-555.
+
+Casel as
+R, Nussenzweig
+A, Wuerffel
+R, Pelanda
+R, Reichlin
+A,
+Heikyung
+S, Clin X-F, Besmer
+E, Kenter A, Rajewski
+K, Nussenzweig
+MC: KU80 is required
+for immunoglobulin
+isotype
+switching.
+EMBO
+J 1998,17:2404-2411.
+The study describes
+the requrrement
+of KU80 for rsotype
+class switching
+suggesting
+a significant
+overlap
+between
+the molecular
+V(D)J recombination
+machinery,
+dsb repair and isotype
+switching.
+
+76.
+.
+
+66.
+.
+
+67.
+
+68.
+
+69.
+*
+
+Liang F, Romanienko
+PJ, Weaver
+Chromosomal
+double-strand
+Proc Nat/ Acad Sci USA 1996,
+
+DT, Jeggo PA, Jasin M:
+break
+repair
+in Ku80-deficient
+93:8929-8933.
+
+Rolink A, Melchers
+F, Andersson
+J: The SCID
+gene product
+is required
+for Smu-Sepsilon
+switching.
+immunity
+1996, 5:319-330.
+
+-
+
+cells.
+
+but not the RAG-2
+heavy chain class
+
+Gao Y, Chaudhuri
+J, Zhu C, Davidson
+L, Weaver
+DT, Alt FW: A
+targeted
+DNA-PK,,-null
+mutation
+reveals
+DNA-PK-independent
+functions
+for KU in V(D)J recombination.
+lmmunitv
+1998. 9:367-376.
+Inactivation
+of the catalytic
+subunit
+of DNA-PK
+confirms
+that DNA-PK
+and KU
+have independent
+functions
+in V(D)J recombination.
+Whereas
+the KU antil
+
+RD, Gottesmann
+MM, Merlin0
+encoded
+at the mouse
+scid
+
+72.
+..
+
+62.
+.
+
+63.
+
+Jhappan
+C, Morse HC Ill, Fleischmann
+G: DNA PK& T-cell tumor
+suppressor
+locus.
+Nat Genef 1997, 17:483-486.
+
+Grawunder
+U, Zimmer D, Fugmann
+S, Schwarz
+K, Lieber
+MR: DNA
+ligase
+IV is essential
+for V(D)J recombination
+and DNA doublestand break repair
+in human
+precursor
+lymphocytes.
+MO/ Cel
+1998,
+2~477-484.
+The authors
+inactivated
+both kgase IV alleles in a human pre-B cell. Because
+neither
+DNA ligase I nor Ill but only ligase IV can functionally
+complement
+the
+defective
+cellular
+phenotype,
+the authors
+establish
+that ligase IV is the only
+DNA ligase necessary
+for V(D)J recombination
+and dsb repair.
+
+77.
+..
+
+Frank KM, Sekiguchi
+JM, Seidl KJ, Swat W, Rathbun
+GA, Cheng H-L,
+Davidson
+L, Kangaloo
+L, Alt FW: Late embryonic
+lethality
+and
+impaired
+V(D)J recombination
+in mice lacking
+DNA ligase
+IV.
+Nature
+1998, 396:173-l
+77.
+This paper, along with [78”1, defines
+in viva, through
+homologous
+inactivation
+in mice, the importance
+of DNA ligase IV for nonhomologous
+end-joining
+- in
+particular
+for V(D)J recombination.
+Animals
+deficient
+in ligase IV show a late
+embryonic
+lethality,
+which - in contrast
+to DNA-PK
+components
+- puts ligase
+IV in an essential
+biochemical
+pathway
+in early mammalian
+development.
+78.
+..
+See
+
+Barnes
+DE, Stamp G, Roswell
+I, Denzel A, Lindahl
+T: Targeted
+disruption
+of the gene encoding
+DNA ligase
+IV leads to lethality
+embryonic
+mice. Curr Biol 1998, 8:1395-l
+398.
+annotation
+[77”1.
+
+in
+
+
