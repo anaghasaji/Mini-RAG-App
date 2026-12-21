@@ -5,6 +5,7 @@ A small retrieval-augmented generation (RAG) app in C#. It answers questions abo
 Everything runs locally with Ollama, so no API key or cloud account is needed.
 
 **How it works**
+
 Indexing (once)    docs/*.txt → split into chunks → embed each chunk → in-memory index
 Answering (each)   question → embed → find the closest chunks → add them to the prompt → LLM answer with citations
 1. Chunking: each document is split into passages of 200 words, overlapping by 30 words so a fact is not cut in half at a boundary.
@@ -13,6 +14,7 @@ Answering (each)   question → embed → find the closest chunks → add them t
 4. Generation: the chunks are numbered and added to the prompt. llama3.2 is instructed to answer only from them, cite sources like [1], and say it doesn't know when the answer isn't there.
 
 **Requirements**
+
 .NET 10 SDK
 Ollama, with these models:
 
@@ -34,9 +36,11 @@ dotnet run
 The app prints the retrieved chunks with their similarity scores before the answer, so you can see what the model was given.
 
 **Example documents**
+
 The docs folder holds text copied from Wikipedia articles on deep learning, machine learning and retrieval-augmented generation. Wikipedia text is available under the CC BY-SA 4.0 licence.
 
 **Project structure**
+
 **File**	                   **Purpose**
 Program.cs	             The whole pipeline: indexing, retrieval, prompt and generation
 docs/	                   The documents the app answers from
